@@ -203,4 +203,4 @@ samples/framework/docker/MVCRandomAnswerGenerator/containerImage
 _dependentPackages/
 
 # Visual Studio Code
-.vscode/
+config.bat
